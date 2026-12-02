@@ -133,7 +133,9 @@ The application does not require a backend server or an external database. Task 
 
 ## Live Demo
 
-Coming soon – GitHub Pages deployment.
+[Launch TaskFlow](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/taskflow/)
+
+The application is deployed using GitHub Pages with automated CI/CD through GitHub Actions.
 
 ## Internship Information
 

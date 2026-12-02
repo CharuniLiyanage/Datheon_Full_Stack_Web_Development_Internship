@@ -16,7 +16,7 @@ This repository contains the projects developed as part of the Datheon Full Stac
 | Task | Project | Status |
 |---|---|---|
 | Task 01 | Developer Portfolio | Completed & Deployed |
-| Task 02 | TaskFlow – Dynamic Task Manager | Development Completed |
+| Task 02 | TaskFlow – Dynamic Task Manager | Completed & Deployed |
 | Task 03 | SkyCast – Weather Forecast Application | Planned |
 
 ## Live Demos
@@ -24,7 +24,7 @@ This repository contains the projects developed as part of the Datheon Full Stac
 | Project | Live Demo |
 |---|---|
 | Developer Portfolio | [View Live Portfolio](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/portfolio/) |
-| TaskFlow | Coming Soon |
+| TaskFlow | [Launch TaskFlow](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/taskflow/) |
 | SkyCast | Coming Soon |
 
 ---
@@ -95,6 +95,7 @@ TaskFlow is a modern and responsive productivity application designed to help us
 - Keyboard-accessible dialogs
 - Delete confirmation dialogs
 - Custom application branding and favicon
+- GitHub Pages deployment
 
 ### Technologies
 
@@ -105,6 +106,8 @@ TaskFlow is a modern and responsive productivity application designed to help us
 - Framer Motion
 - Lucide React
 - Browser localStorage
+- GitHub Actions
+- GitHub Pages
 
 ### Application Architecture
 
@@ -112,11 +115,21 @@ TaskFlow follows a modular, component-based frontend architecture with reusable 
 
 The application does not require a backend server or an external database. Task data and theme preferences are stored locally in the user's browser.
 
+### Testing and Validation
+
+- ESLint code quality checks passed
+- Production build completed successfully
+- Functional testing completed
+- Keyboard accessibility testing completed
+- Responsive design testing completed
+- Dependency audit reported zero known vulnerabilities at the time of testing
+- Live deployment testing completed
+
 ### Project Links
 
 - [View Source Code](./Task-02-TaskFlow)
 - [Project Documentation](./Task-02-TaskFlow/README.md)
-- **Live Demo:** Coming Soon
+- [Live Demo](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/taskflow/)
 
 ### Run Locally
 
@@ -200,11 +213,35 @@ Create a production build using:
 npm run build
 ```
 
+Check dependencies for known security vulnerabilities:
+
+```bash
+npm audit
+```
+
 ## Deployment
 
-The projects are hosted or planned to be hosted using GitHub Pages.
+The completed projects are hosted using GitHub Pages.
 
-GitHub Actions is used to automate the build and deployment process. Each application is maintained in a separate project directory within this repository.
+GitHub Actions is used to automate the build and deployment process. Each application is maintained in a separate project directory within this repository and deployed to an independent URL path.
+
+| Project | Deployment Path | Status |
+|---|---|---|
+| Developer Portfolio | `/portfolio/` | Live |
+| TaskFlow | `/taskflow/` | Live |
+| SkyCast | `/skycast/` | Planned |
+
+### Automated Deployment Workflow
+
+1. Checkout the GitHub repository.
+2. Configure the Node.js environment.
+3. Install project dependencies.
+4. Generate production builds.
+5. Prepare the deployment directory.
+6. Upload the deployment artifact.
+7. Deploy applications to GitHub Pages.
+
+The deployment workflow runs automatically whenever changes are pushed to the main branch. Manual deployment is also supported through GitHub Actions.
 
 ## Learning Outcomes
 
@@ -215,25 +252,18 @@ GitHub Actions is used to automate the build and deployment process. Each applic
 - Browser-based data persistence
 - CRUD application development
 - Search, filtering, and sorting functionality
+- Task management and productivity tracking
 - UI animations and accessibility improvements
+- Application branding and metadata configuration
+- Functional and responsive testing
+- Dependency security auditing
 - Git and GitHub version control
 - Automated deployment using GitHub Actions and GitHub Pages
+- Technical documentation and project organization
 
 ## Author
 
 **Charuni Hansika**
 
 Computer Science Undergraduate  
-University of Ruhuna, Sri Lanka
-
-- [GitHub](https://github.com/CharuniLiyanage)
-- [LinkedIn](https://www.linkedin.com/in/charuni-hansika/)
-- [Personal Portfolio](https://charuniliyanage.github.io/charuni-portfolio/)
-
-## Acknowledgements
-
-Datheon – Full Stack Web Development Internship Program.
-
----
-
-Developed as part of the Datheon Full Stack Web Development Internship 2026.
+University of Ruh
