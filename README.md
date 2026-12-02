@@ -78,3 +78,7 @@ University of Ruhuna, Sri Lanka
 ## Acknowledgements
 
 Datheon – Full Stack Web Development Internship Program.
+
+## Live Demo
+
+[View Live Portfolio](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/portfolio/)

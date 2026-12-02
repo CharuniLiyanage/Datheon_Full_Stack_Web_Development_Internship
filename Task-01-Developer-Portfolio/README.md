@@ -4,9 +4,9 @@ A modern, responsive personal portfolio website developed
 to showcase my technical skills, software projects, education,
 work experience, and professional certifications.
 
-## Live Website
+## Live Demo
 
-[View My Portfolio](https://charuniliyanage.github.io/charuni-portfolio/)
+[View Live Portfolio](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/portfolio/)
 
 ## Features
 
