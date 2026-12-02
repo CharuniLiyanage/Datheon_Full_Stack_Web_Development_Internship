@@ -31,6 +31,8 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      # Task 01 - Developer Portfolio
+
       - name: Install portfolio dependencies
         working-directory: Task-01-Developer-Portfolio
         run: npm install
@@ -39,10 +41,26 @@ jobs:
         working-directory: Task-01-Developer-Portfolio
         run: npm run build
 
+      # Task 02 - TaskFlow
+
+      - name: Install TaskFlow dependencies
+        working-directory: Task-02-TaskFlow
+        run: npm install
+
+      - name: Build TaskFlow
+        working-directory: Task-02-TaskFlow
+        run: npm run build
+
+      # Prepare GitHub Pages deployment
+
       - name: Prepare deployment folder
         run: |
           mkdir -p deployment/portfolio
+          mkdir -p deployment/taskflow
+
           cp -r Task-01-Developer-Portfolio/dist/. deployment/portfolio/
+          cp -r Task-02-TaskFlow/dist/. deployment/taskflow/
+
           touch deployment/.nojekyll
 
       - name: Upload deployment artifact
