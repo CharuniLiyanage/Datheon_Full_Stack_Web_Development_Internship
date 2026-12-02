@@ -33,7 +33,7 @@ jobs:
 
       - name: Install portfolio dependencies
         working-directory: Task-01-Developer-Portfolio
-        run: npm ci
+        run: npm install
 
       - name: Build portfolio
         working-directory: Task-01-Developer-Portfolio
