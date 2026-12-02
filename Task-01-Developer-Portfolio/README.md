@@ -354,6 +354,8 @@ The application has undergone development testing, production build verification
 | Curriculum vitae access | Passed |
 | GitHub Actions deployment | Passed |
 | Live deployment testing | Passed |
+| Dependency security audit (December 2, 2026) | 0 reported vulnerabilities |
+| Post-update regression testing | Passed |
 
 ### Code Quality Practices
 
@@ -376,7 +378,20 @@ Dependency security checks can be performed using:
 npm audit
 ```
 
-A follow-up review of previously reported dependency vulnerabilities is pending.
+The dependency security review was completed on December 2, 2026. The initial audit reported four vulnerabilities (one critical and three moderate), involving `cross-spawn`, `minimatch`, `@eslint/config-array`, and `eslint`.
+
+The reported issues were resolved using `npm audit fix` without forced updates. A subsequent `npm audit` reported zero vulnerabilities across 192 audited packages.
+
+| Validation | Result |
+|---|---|
+| Initial reported vulnerabilities | 4 |
+| Reported vulnerabilities after remediation | 0 |
+| ESLint validation | Passed |
+| Production build | Passed |
+| Regression testing | Passed |
+| GitHub Pages redeployment | Successful |
+
+The audit result reflects known dependency vulnerabilities at the time of testing and does not guarantee the absence of all security risks.
 
 ## 🔒 Privacy and Data Storage
 
@@ -521,6 +536,7 @@ Through this project, I gained practical experience in:
 | Data Storage | Browser localStorage |
 | Development Status | Completed |
 | Functional Testing Status | Completed |
+| Dependency Security Review | Completed |
 | Deployment Status | Completed & Live |
 | Hosting Platform | GitHub Pages |
 | Internship Release | December 2026 |
@@ -572,3 +588,4 @@ Aspiring Software Engineer
 **Personal Developer Portfolio | Showcasing Skills. Building Solutions. Creating Opportunities.**
 
 Developed as part of the **Datheon Full Stack Web Development Internship – December 2026**.
+
