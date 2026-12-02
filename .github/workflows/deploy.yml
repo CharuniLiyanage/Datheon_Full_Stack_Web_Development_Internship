@@ -1,3 +1,4 @@
+
 name: Deploy Internship Projects
 
 on:
@@ -32,6 +33,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       # Task 01 - Developer Portfolio
+
       - name: Install portfolio dependencies
         working-directory: Task-01-Developer-Portfolio
         run: npm install
@@ -41,6 +43,7 @@ jobs:
         run: npm run build
 
       # Task 02 - TaskFlow
+
       - name: Install TaskFlow dependencies
         working-directory: Task-02-TaskFlow
         run: npm install
@@ -50,6 +53,7 @@ jobs:
         run: npm run build
 
       # Task 03 - SkyCast
+
       - name: Install SkyCast dependencies
         working-directory: Task-03-SkyCast
         run: npm install
@@ -58,12 +62,15 @@ jobs:
         working-directory: Task-03-SkyCast
         run: npm run build
 
-      # Prepare all applications
+      # Prepare deployment
+
       - name: Prepare deployment folder
         run: |
           mkdir -p deployment/portfolio
           mkdir -p deployment/taskflow
           mkdir -p deployment/skycast
+
+          cp -r showcase/. deployment/
 
           cp -r Task-01-Developer-Portfolio/dist/. deployment/portfolio/
           cp -r Task-02-TaskFlow/dist/. deployment/taskflow/
@@ -82,7 +89,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     runs-on: ubuntu-latest
-
     needs: build
 
     steps:
