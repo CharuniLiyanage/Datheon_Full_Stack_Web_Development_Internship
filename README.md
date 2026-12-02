@@ -2,6 +2,8 @@
 
 This repository contains the projects developed as part of the Datheon Full Stack Web Development Internship, demonstrating practical skills in modern web development, responsive UI design, REST API integration, application logic, data visualization, performance optimization, and automated deployment.
 
+All three selected internship projects have been successfully developed, tested, and deployed to GitHub Pages.
+
 ## Internship Details
 
 - **Organization:** Datheon
@@ -10,6 +12,8 @@ This repository contains the projects developed as part of the Datheon Full Stac
 - **Start Date:** December 2, 2026
 - **Deadline:** December 30, 2026
 - **Batch:** 01 – Sri Lanka
+- **Selected Projects:** 3
+- **Completed Projects:** 3
 
 ## Projects
 
@@ -17,7 +21,7 @@ This repository contains the projects developed as part of the Datheon Full Stac
 |---|---|---|
 | Task 01 | Developer Portfolio | Completed & Deployed |
 | Task 02 | TaskFlow – Dynamic Task Manager | Completed & Deployed |
-| Task 03 | SkyCast – Weather Forecast Application | Completed – Deployment Pending |
+| Task 03 | SkyCast – Weather Forecast Application | Completed & Deployed |
 
 ## Live Demos
 
@@ -25,7 +29,7 @@ This repository contains the projects developed as part of the Datheon Full Stac
 |---|---|
 | Developer Portfolio | [View Live Portfolio](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/portfolio/) |
 | TaskFlow | [Launch TaskFlow](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/taskflow/) |
-| SkyCast | Coming Soon |
+| SkyCast | [Launch SkyCast](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/skycast/) |
 
 ---
 
@@ -52,6 +56,29 @@ An enhanced version of my personal developer portfolio showcasing technical skil
 - JavaScript
 - CSS3
 - Lucide React
+- Browser localStorage
+- GitHub Actions
+- GitHub Pages
+
+### Application Architecture
+
+The Developer Portfolio follows a component-based frontend architecture with reusable React components for navigation, hero content, project showcases, skills, education, and professional information.
+
+Theme preferences are stored locally in the browser, allowing users to maintain their selected appearance across sessions.
+
+Interactive project modals provide detailed project information without requiring navigation to separate pages.
+
+### Testing and Validation
+
+- ESLint code quality checks passed
+- Production build completed successfully
+- Theme switching tested
+- Theme persistence tested
+- Project detail modals tested
+- Mobile navigation tested
+- Responsive design tested
+- Project images and external links verified
+- Live deployment testing completed
 
 ### Project Links
 
@@ -106,6 +133,7 @@ TaskFlow is a modern and responsive productivity application designed to help us
 - Framer Motion
 - Lucide React
 - Browser localStorage
+- ESLint
 - GitHub Actions
 - GitHub Pages
 
@@ -115,13 +143,28 @@ TaskFlow follows a modular, component-based frontend architecture with reusable 
 
 The application does not require a backend server or an external database. Task data and theme preferences are stored locally in the user's browser.
 
+### Application Views
+
+| View | Description |
+|---|---|
+| Overview | Productivity dashboard with task statistics and progress |
+| All Tasks | Manage all created tasks |
+| Today | View tasks scheduled for the current day |
+| Upcoming | View tasks with upcoming due dates |
+| Completed | View completed tasks |
+
 ### Testing and Validation
 
 - ESLint code quality checks passed
 - Production build completed successfully
-- Functional testing completed
+- CRUD functionality tested
+- Task completion and status management tested
+- Search, filtering, and sorting tested
+- Due date and overdue task handling tested
+- Dashboard statistics tested
 - Keyboard accessibility testing completed
 - Responsive design testing completed
+- localStorage persistence tested
 - Dependency audit reported zero known vulnerabilities at the time of testing
 - Live deployment testing completed
 
@@ -178,6 +221,7 @@ The application integrates the Open-Meteo Weather API and Geocoding API to retri
 - Smooth animations and transitions
 - Custom application branding and favicon
 - Route-based lazy loading and code splitting
+- Automated GitHub Pages deployment
 
 ### Application Pages
 
@@ -205,6 +249,8 @@ The application integrates the Open-Meteo Weather API and Geocoding API to retri
 - React Context API
 - Browser localStorage
 - ESLint
+- GitHub Actions
+- GitHub Pages
 
 ### Application Architecture
 
@@ -234,6 +280,17 @@ The main JavaScript bundle size was reduced by approximately **54.2%**.
 
 Additional pages and their associated dependencies are loaded on demand, reducing the amount of JavaScript required during the initial application load.
 
+### Optimization Techniques
+
+- Route-based code splitting
+- React lazy loading
+- Suspense loading states
+- Debounced city search requests
+- Request cancellation using AbortController
+- Temporary caching of multi-city weather information
+- Reusable React components
+- Optimized production builds using Vite
+
 ### Testing and Validation
 
 - ESLint code quality checks passed
@@ -242,18 +299,35 @@ Additional pages and their associated dependencies are loaded on demand, reducin
 - Dependency security audit completed
 - Production preview testing completed
 - Weather API integration tested
+- Worldwide city search tested
+- Current weather information tested
+- Five-day and hourly forecasts tested
 - Application navigation tested
 - Interactive weather charts tested
+- Explore page functionality tested
+- Continent filtering tested
 - City search and comparison tested
 - Favorite city management tested
+- Recent search history tested
 - Theme and temperature unit switching tested
+- Settings and default location tested
 - Browser storage persistence tested
 - Responsive design tested
 - Custom branding and favicon verified
+- Browser console verification completed
+- GitHub Actions deployment completed
+- Live deployment testing completed
 
 ### Weather Data Provider
 
 Weather information is provided by [Open-Meteo](https://open-meteo.com/).
+
+The application integrates the following services:
+
+| API | Purpose |
+|---|---|
+| Open-Meteo Forecast API | Current weather conditions and forecasts |
+| Open-Meteo Geocoding API | Worldwide city search and geographic coordinates |
 
 SkyCast is intended for educational and informational purposes. Weather forecasts are estimates and should not replace official severe weather warnings.
 
@@ -261,7 +335,7 @@ SkyCast is intended for educational and informational purposes. Weather forecast
 
 - [View Source Code](./Task-03-SkyCast)
 - [Project Documentation](./Task-03-SkyCast/README.md)
-- Live Demo – Coming Soon
+- [Live Demo](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/skycast/)
 
 ### Run Locally
 
@@ -271,13 +345,15 @@ npm install
 npm run dev
 ```
 
+No API key or environment variable configuration is required.
+
 ### Application Version
 
-**Version:** 1.0.0
-
-**Development Status:** Completed
-
-**Deployment Status:** Pending
+- **Version:** 1.0.0
+- **Development Status:** Completed
+- **Testing Status:** Completed
+- **Deployment Status:** Completed & Live
+- **Hosting Platform:** GitHub Pages
 
 ---
 
@@ -293,6 +369,7 @@ Datheon_Full_Stack_Web_Development_Internship/
 │   ├── public/
 │   ├── src/
 │   ├── package.json
+│   ├── package-lock.json
 │   ├── vite.config.js
 │   └── README.md
 │
@@ -300,6 +377,7 @@ Datheon_Full_Stack_Web_Development_Internship/
 │   ├── public/
 │   ├── src/
 │   ├── package.json
+│   ├── package-lock.json
 │   ├── vite.config.js
 │   └── README.md
 │
@@ -307,6 +385,7 @@ Datheon_Full_Stack_Web_Development_Internship/
 │   ├── public/
 │   ├── src/
 │   ├── package.json
+│   ├── package-lock.json
 │   ├── vite.config.js
 │   └── README.md
 │
@@ -315,6 +394,27 @@ Datheon_Full_Stack_Web_Development_Internship/
 ```
 
 Each application is maintained independently with its own source code, dependencies, configuration, and project documentation.
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend Framework | React |
+| Programming Language | JavaScript |
+| Styling | CSS3, Tailwind CSS |
+| Build Tool | Vite |
+| Routing | React Router |
+| Animations | Framer Motion, CSS Animations |
+| Icons | Lucide React |
+| Data Visualization | Recharts |
+| API Integration | Open-Meteo Weather and Geocoding APIs |
+| State Management | React Hooks, Context API |
+| Data Persistence | Browser localStorage |
+| Code Quality | ESLint |
+| Version Control | Git |
+| Repository Hosting | GitHub |
+| CI/CD | GitHub Actions |
+| Application Hosting | GitHub Pages |
 
 ## Getting Started
 
@@ -337,72 +437,169 @@ Navigate to the repository:
 cd Datheon_Full_Stack_Web_Development_Internship
 ```
 
-Navigate to the relevant project directory, install its dependencies, and start the development server.
+Navigate to the relevant project directory.
+
+For example, to run SkyCast:
+
+```bash
+cd Task-03-SkyCast
+```
+
+Install project dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
+Open the local development URL displayed in the terminal.
+
+## Available Commands
+
+Run the following commands from the relevant project directory.
+
+| Command | Description |
+|---|---|
+| npm install | Install project dependencies |
+| npm run dev | Start the development server |
+| npm run lint | Run ESLint code quality checks |
+| npm run build | Generate a production build |
+| npm run preview | Preview the production build |
+| npm audit | Check dependencies for known security vulnerabilities |
+
 ## Code Quality
 
-Each developed project can be checked using:
+Each project follows a component-based architecture with an emphasis on reusable components, maintainable code, responsive layouts, and organized project structures.
 
-```bash
-npm run lint
-```
+### Validation Activities
 
-Create a production build using:
+- ESLint code quality checks
+- Production build verification
+- Functional application testing
+- Responsive layout testing
+- Browser storage testing
+- Application navigation testing
+- User interface testing
+- Dependency security auditing
+- Live deployment testing
 
-```bash
-npm run build
-```
+### Project Validation Summary
 
-Preview the production build using:
+| Validation | Portfolio | TaskFlow | SkyCast |
+|---|---|---|---|
+| ESLint | Passed | Passed | Passed |
+| Production Build | Passed | Passed | Passed |
+| Functional Testing | Completed | Completed | Completed |
+| Responsive Testing | Completed | Completed | Completed |
+| GitHub Pages Deployment | Successful | Successful | Successful |
+| Live Website Testing | Completed | Completed | Completed |
 
-```bash
-npm run preview
-```
+## Data Storage and Privacy
 
-Check dependencies for known security vulnerabilities:
+The three applications are implemented as frontend web applications without requiring a dedicated backend server or external database.
 
-```bash
-npm audit
-```
+Browser localStorage is used to persist application-specific information.
+
+| Project | Stored Information |
+|---|---|
+| Developer Portfolio | Theme preferences |
+| TaskFlow | Tasks and theme preferences |
+| SkyCast | Selected locations, favorite cities, recent searches, theme preferences, and temperature units |
+
+SkyCast sends city search queries and geographic coordinates to Open-Meteo to retrieve weather information.
 
 ## Deployment
 
-GitHub Pages is used as the hosting platform for the internship projects.
+All three internship projects are successfully hosted using GitHub Pages.
 
 GitHub Actions automates the build and deployment process. Each application is maintained in a separate project directory within this repository and deployed to an independent URL path.
+
+### Deployment Information
+
+| Item | Details |
+|---|---|
+| Hosting Platform | GitHub Pages |
+| CI/CD Platform | GitHub Actions |
+| Production Branch | main |
+| Build Tool | Vite |
+| Node.js Version | 22 |
+| Build Command | npm run build |
+| Build Output | dist |
+| Workflow File | .github/workflows/deploy.yml |
+| Deployed Applications | 3 |
+
+### Deployment Paths
 
 | Project | Deployment Path | Status |
 |---|---|---|
 | Developer Portfolio | `/portfolio/` | Live |
 | TaskFlow | `/taskflow/` | Live |
-| SkyCast | `/skycast/` | Pending |
+| SkyCast | `/skycast/` | Live |
 
 ### Automated Deployment Workflow
 
 1. Checkout the GitHub repository.
 2. Configure the Node.js environment.
-3. Install project dependencies.
-4. Generate production builds.
-5. Prepare the deployment directory.
-6. Upload the deployment artifact.
-7. Deploy applications to GitHub Pages.
+3. Configure GitHub Pages.
+4. Install Developer Portfolio dependencies.
+5. Generate the Developer Portfolio production build.
+6. Install TaskFlow dependencies.
+7. Generate the TaskFlow production build.
+8. Install SkyCast dependencies.
+9. Generate the SkyCast production build.
+10. Prepare the combined deployment directory.
+11. Upload the GitHub Pages deployment artifact.
+12. Deploy all three applications to GitHub Pages.
 
-The deployment workflow runs automatically whenever changes are pushed to the main branch. Manual deployment is also supported through GitHub Actions.
+The deployment workflow runs automatically whenever changes are pushed to the main branch.
 
-The workflow will be extended to include SkyCast before its production deployment.
+Manual deployment is also supported through GitHub Actions.
+
+### Deployment Architecture
+
+```text
+GitHub Repository
+        │
+        ▼
+GitHub Actions Workflow
+        │
+        ├── Install & Build Developer Portfolio
+        │
+        ├── Install & Build TaskFlow
+        │
+        └── Install & Build SkyCast
+        │
+        ▼
+Combined Deployment Artifact
+        │
+        ▼
+GitHub Pages
+        │
+        ├── /portfolio/
+        ├── /taskflow/
+        └── /skycast/
+```
+
+### Deployment Links
+
+- [GitHub Actions Workflows](https://github.com/CharuniLiyanage/Datheon_Full_Stack_Web_Development_Internship/actions)
+- [Developer Portfolio](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/portfolio/)
+- [TaskFlow](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/taskflow/)
+- [SkyCast](https://charuniliyanage.github.io/Datheon_Full_Stack_Web_Development_Internship/skycast/)
 
 ## Learning Outcomes
 
-Through this internship, I gained practical experience in:
+Through these internship projects, I gained practical experience in:
 
 - Modern frontend application development
 - Responsive and mobile-first UI design
 - Component-based application architecture
+- Reusable UI component development
 - React Hooks and Context API
 - Global application state management
 - Browser-based data persistence
@@ -412,11 +609,13 @@ Through this internship, I gained practical experience in:
 - REST API integration
 - Asynchronous data fetching
 - API error handling and loading states
+- API request optimization
 - Interactive data visualization
 - Client-side routing
 - Weather data processing and presentation
 - Application caching strategies
 - UI animations and accessibility improvements
+- Light and dark theme implementation
 - Application branding and metadata configuration
 - Lazy loading and route-based code splitting
 - Frontend performance optimization
@@ -424,7 +623,25 @@ Through this internship, I gained practical experience in:
 - Dependency security auditing
 - Git and GitHub version control
 - Automated deployment using GitHub Actions and GitHub Pages
+- Multi-project repository management
 - Technical documentation and project organization
+
+## Project Completion Summary
+
+| Item | Status |
+|---|---|
+| Task 01 – Developer Portfolio | Completed |
+| Task 02 – TaskFlow | Completed |
+| Task 03 – SkyCast | Completed |
+| Application Development | Completed |
+| Functional Testing | Completed |
+| Responsive Design Testing | Completed |
+| Production Builds | Completed |
+| Individual Project Documentation | Completed |
+| Automated Deployment | Completed |
+| Live Website Testing | Completed |
+
+**Selected Projects Completed: 3/3**
 
 ## Author
 
@@ -432,6 +649,8 @@ Through this internship, I gained practical experience in:
 
 Computer Science Undergraduate  
 University of Ruhuna, Sri Lanka
+
+Aspiring Software Engineer
 
 - [GitHub](https://github.com/CharuniLiyanage)
 - [LinkedIn](https://www.linkedin.com/in/charuni-hansika/)
@@ -443,6 +662,7 @@ University of Ruhuna, Sri Lanka
 - Open-Meteo – Weather and geocoding API services
 - React and Vite communities
 - Tailwind CSS
+- React Router
 - Framer Motion
 - Lucide React
 - Recharts
@@ -451,3 +671,5 @@ University of Ruhuna, Sri Lanka
 ---
 
 Developed as part of the **Datheon Full Stack Web Development Internship – December 2026**.
+
+**Three Projects. One Repository. Practical Learning.**
